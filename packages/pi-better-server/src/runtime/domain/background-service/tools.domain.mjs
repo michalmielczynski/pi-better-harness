@@ -16,7 +16,7 @@ import { inspectTaskProcess } from "./task-diagnostics.domain.mjs";
 import { FIRST_WATCH_CHECK_WAIT_MS, isTerminalStatus } from "./types.domain.mjs";
 export { formatLaunch } from "./output.domain.mjs";
 const JsonPathSchema = Type.String({
-    pattern: "^\\$",
+    pattern: "^[$]",
     description: "Root-prefixed JSON path, e.g. $.status, $.terminalFailure, or $.steps[0].status. Bare keys and wildcards are unsupported.",
 });
 const ConditionSchema = Type.Union([
